@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e99ab9">
+<title>Jardín de Cerezos y Margaritas ♡</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="petals" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="brand"><span>🌸</span><div>Jardín de Cerezos<br>y Margaritas <b>♡</b></div></div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+</header>
+<aside class="sidebar" id="sidebar">
+  <button class="nav active" data-section="inicio">⌂ <span>Inicio</span></button>
+  <button class="nav" data-section="mensajes">♡ <span>Mensajes</span></button>
+  <button class="nav" data-section="frases">✿ <span>Frases bonitas</span></button>
+  <button class="nav" data-section="flores">🌷 <span>Las flores</span></button>
+  <button class="nav" data-section="acerca">ⓘ <span>Acerca de</span></button>
+</aside>
+<main>
+  <section id="inicio" class="section active">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Un pequeño rincón para alguien especial</p>
+        <h1>Entre cerezos y margaritas,<br><em>todo se siente más bonito.</em></h1>
+        <p class="lead">Un jardín lleno de flores, palabras bonitas y pequeños recordatorios de lo especial que puede ser la vida.</p>
+        <button class="primary" id="surpriseBtn">Descubrir un mensaje ♡</button>
+      </div>
+      <div class="daily glass">
+        <span class="flower-icon">🌸</span>
+        <small>MENSAJE DEL DÍA</small>
+        <p id="dailyMessage">Que nunca se te olvide lo especial que eres y la luz tan bonita que llevas contigo. ♡</p>
+      </div>
+      <div class="bottom-note">“Entre cerezos y margaritas, encuentro un lugar perfecto para pensar en ti.” ♡</div>
+    </div>
+    <div class="quick-phrases">
+      <div>💗 Eres mi alegría.</div><div>🌼 Me haces sonreír.</div>
+      <div>🌸 Contigo todo es más bonito.</div><div>♡ Gracias por existir.</div>
+    </div>
+  </section>
+
+  <section id="mensajes" class="section">
+    <div class="section-heading"><p class="eyebrow">Palabras que abrazan el corazón</p><h2>Mensajes para ti ♡</h2><p>Pequeñas palabras para recordarte lo increíble que eres.</p></div>
+    <article class="message-card">
+      <div class="big-flower">🌸</div><p id="messageText">Hay personas que llegan sin hacer ruido y, poco a poco, convierten cualquier día normal en uno especial. Tú tienes esa magia.</p>
+      <button class="primary" id="newMessage">Otro mensajito ✨</button>
+      <button class="secondary" id="copyMessage">Copiar mensaje</button>
+      <span id="copyStatus" aria-live="polite"></span>
+    </article>
+  </section>
+
+  <section id="frases" class="section">
+    <div class="section-heading"><p class="eyebrow">Un jardín de palabras</p><h2>Frases bonitas 🌼</h2><p>Lee una cuando necesites un poquito de alegría.</p></div>
+    <div class="quote-grid" id="quoteGrid"></div>
+  </section>
+
+  <section id="flores" class="section">
+    <div class="section-heading"><p class="eyebrow">Belleza que inspira</p><h2>Dos flores, un mismo jardín</h2><p>La delicadeza de los cerezos y la alegría sencilla de las margaritas.</p></div>
+    <div class="flower-info">
+      <article><img class="flower-photo cherry-photo" src="assets/cerezo-japones.png" alt="Árbol de cerezo japonés cubierto de flores rosadas"><div class="flower-description"><h3>🌸 Cerezo japonés — Sakura</h3><p>Sus flores rosadas anuncian la primavera y nos recuerdan que los momentos más hermosos también pueden ser delicados y especiales. El sakura simboliza la belleza de los nuevos comienzos y lo valioso de disfrutar cada instante.</p></div></article>
+      <article><img class="flower-photo daisy-photo" src="assets/margaritas.jpg" alt="Ramo de margaritas blancas con centros amarillos"><div class="flower-description"><h3>🌼 Margaritas</h3><p>Con sus pétalos blancos y su centro dorado, representan la alegría, la ternura y la belleza de las cosas sencillas. Son un pequeño recordatorio de que siempre podemos encontrar motivos para sonreír.</p></div></article>
+    </div>
+    <p class="caption">Cada flor tiene su propia belleza y su propia historia. ♡</p>
+  </section>
+
+  <section id="acerca" class="section">
+    <div class="section-heading"><p class="eyebrow">Hecho con cariño</p><h2>Un lugar especial ♡</h2></div>
+    <div class="message-card"><p>Este pequeño software fue creado como un jardín digital: un espacio tranquilo donde las flores, los colores y las palabras bonitas se unen para alegrar el día de alguien especial.</p><p>Que cada cerezo te recuerde la belleza de los nuevos comienzos y cada margarita la alegría de las pequeñas cosas.</p><div class="big-flower">🌸 🌼 🌸</div></div>
+  </section>
+  <footer>Hecho con flores, ternura y muchos buenos deseos ♡</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
